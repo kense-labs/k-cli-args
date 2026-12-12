@@ -1,0 +1,10 @@
+package {
+    name = "cli_args"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "cli_args.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
